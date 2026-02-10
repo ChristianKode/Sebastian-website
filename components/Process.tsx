@@ -13,7 +13,7 @@ export function Process() {
     ];
 
     return (
-        <section className="py-24 border-t border-white/5 bg-muted/30 relative">
+        <section id="about" className="py-24 border-t border-white/5 bg-muted/30 relative">
             <div className="container px-4 md:px-6">
                 <div className="mb-12">
                     <h2 className="text-2xl font-display font-medium text-white mb-2">{t.process.title}</h2>
