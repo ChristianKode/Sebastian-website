@@ -24,14 +24,18 @@ export function PortfolioGrid() {
                         <h2 className="text-3xl md:text-4xl font-display font-medium text-white">{t.portfolio.title}</h2>
                         <p className="text-white/60">{t.portfolio.subtitle}</p>
                     </div>
-                    <Link href="#contact" className="hidden md:block text-white/80 hover:text-white border-b border-white/20 hover:border-white transition-colors pb-1">
+                    <Link href="/gallery" className="hidden md:block text-white/80 hover:text-white border-b border-white/20 hover:border-white transition-colors pb-1">
                         {t.portfolio.view_full}
                     </Link>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {portfolioItems.map((item) => (
-                        <div key={item.id} className="group relative aspect-[4/5] overflow-hidden rounded-lg bg-neutral-800 cursor-pointer">
+                        <Link
+                            key={item.id}
+                            href={`/gallery?category=${item.category}`}
+                            className="group relative aspect-[4/5] overflow-hidden rounded-lg bg-neutral-800 cursor-pointer block"
+                        >
                             <Image
                                 src={item.image}
                                 alt={item.title}
@@ -48,12 +52,12 @@ export function PortfolioGrid() {
                                     <h3 className="text-xl font-display font-medium text-white">{item.title}</h3>
                                 </div>
                             </div>
-                        </div>
+                        </Link>
                     ))}
                 </div>
 
                 <div className="mt-12 text-center md:hidden">
-                    <Link href="#portfolio" className="text-white/80 hover:text-white border-b border-white/20 hover:border-white transition-colors pb-1">
+                    <Link href="/gallery" className="text-white/80 hover:text-white border-b border-white/20 hover:border-white transition-colors pb-1">
                         View full portfolio
                     </Link>
                 </div>

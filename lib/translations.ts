@@ -7,6 +7,7 @@ export const translations = {
             services: "Services",
             about: "About",
             testimonials: "Testimonials",
+            pricing: "Pricing",
             contact: "Book a shoot",
         },
         hero: {
@@ -54,7 +55,7 @@ export const translations = {
             title: "Kind Words",
         },
         pricing: {
-            title: "Investment",
+            title: "Pricing",
             subtitle: "Transparent pricing for lasting memories.",
             tiers: {
                 starter: {
@@ -100,7 +101,7 @@ export const translations = {
             terms: "Terms of Service",
             social: "Social",
             rights: "All rights reserved.",
-            designed: "Designed with ♥ by Gemini"
+            designed: ""
         }
     },
     no: {
@@ -109,6 +110,7 @@ export const translations = {
             services: "Tjenester",
             about: "Om oss",
             testimonials: "Omtaler",
+            pricing: "Priser",
             contact: "Bestill time",
         },
         hero: {
@@ -156,7 +158,7 @@ export const translations = {
             title: "Omtaler",
         },
         pricing: {
-            title: "Investering",
+            title: "Priser",
             subtitle: "Gjennomsiktige priser for varige minner.",
             tiers: {
                 starter: {
@@ -202,7 +204,7 @@ export const translations = {
             terms: "Vilkår for bruk",
             social: "Sosialt",
             rights: "Alle rettigheter reservert.",
-            designed: "Designet med ♥ av Gemini"
+            designed: ""
         }
-    }
+    },
 };

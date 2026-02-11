@@ -24,14 +24,14 @@ export function CTASection() {
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                    <Link href="mailto:hello@fitjarvisuals.com">
+                    <Link href="mailto:hei@fitjarvisuals.no">
                         <Button size="lg" className="rounded-full px-10 h-14 text-lg bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_20px_-5px_var(--color-primary)] transition-all hover:scale-105">
                             {t.cta.button_primary}
                         </Button>
                     </Link>
-                    <Link href="mailto:hello@fitjarvisuals.com">
+                    <Link href="mailto:hei@fitjarvisuals.no">
                         <Button variant="ghost" size="lg" className="rounded-full px-8 h-14 text-lg text-white hover:bg-primary hover:text-primary-foreground group border border-transparent">
-                            hello@fitjarvisuals.com
+                            hei@fitjarvisuals.no
                             <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
                         </Button>
                     </Link>

@@ -12,10 +12,11 @@ export function NavBar() {
     const { t, language, setLanguage } = useLanguage();
 
     const navLinks = [
-        { name: t.nav.portfolio, href: "#portfolio" },
-        { name: t.nav.services, href: "#services" },
-        { name: t.nav.about, href: "#about" },
-        { name: t.nav.testimonials, href: "#testimonials" },
+        { name: t.nav.portfolio, href: "/#portfolio" },
+        { name: t.nav.services, href: "/#services" },
+        { name: t.nav.about, href: "/#about" },
+        { name: t.nav.testimonials, href: "/#testimonials" },
+        { name: t.nav.pricing, href: "/#pricing" },
     ];
 
     useEffect(() => {

@@ -32,7 +32,7 @@ export function Hero() {
                                     {t.hero.cta_primary}
                                 </Button>
                             </Link>
-                            <Link href="#portfolio">
+                            <Link href="/gallery">
                                 <Button variant="outline" size="lg" className="rounded-full px-8 w-full sm:w-auto group">
                                     {t.hero.cta_secondary}
                                     <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />

@@ -26,11 +26,11 @@ export function Footer() {
                     <div>
                         <h4 className="font-medium text-white mb-6">{t.footer.explore}</h4>
                         <ul className="space-y-3">
-                            <li><Link href="#portfolio" className="text-white/60 hover:text-primary text-sm transition-colors">{t.nav.portfolio}</Link></li>
-                            <li><Link href="#services" className="text-white/60 hover:text-primary text-sm transition-colors">{t.nav.services}</Link></li>
-                            <li><Link href="#about" className="text-white/60 hover:text-primary text-sm transition-colors">{t.nav.about}</Link></li>
-                            <li><Link href="#testimonials" className="text-white/60 hover:text-primary text-sm transition-colors">{t.nav.testimonials}</Link></li>
-                            <li><Link href="#pricing" className="text-white/60 hover:text-primary text-sm transition-colors">{t.pricing.title}</Link></li>
+                            <li><Link href="/#portfolio" className="text-white/60 hover:text-primary text-sm transition-colors">{t.nav.portfolio}</Link></li>
+                            <li><Link href="/#services" className="text-white/60 hover:text-primary text-sm transition-colors">{t.nav.services}</Link></li>
+                            <li><Link href="/#about" className="text-white/60 hover:text-primary text-sm transition-colors">{t.nav.about}</Link></li>
+                            <li><Link href="/#testimonials" className="text-white/60 hover:text-primary text-sm transition-colors">{t.nav.testimonials}</Link></li>
+                            <li><Link href="/#pricing" className="text-white/60 hover:text-primary text-sm transition-colors">{t.nav.pricing}</Link></li>
                         </ul>
                     </div>
 
